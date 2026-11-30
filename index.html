@@ -1,8 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ZEPGA Consultores</title>
   <style>
     body {
@@ -13,7 +13,7 @@
       color: #1a237e;
     }
     .header {
-      background: #2156a3; /* Azul menos oscuro */
+      background: linear-gradient(135deg, #19398a, #2f53d7);
       color: #fff;
       text-align: center;
       padding: 40px 0 28px 0;
@@ -22,9 +22,8 @@
     .header .logo-img {
       height: 90px;
       width: auto;
-      border-radius: 16px;
-      box-shadow: 0 2px 12px rgba(25, 118, 210, 0.10);
-      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
       margin-bottom: 18px;
       margin-top: 8px;
     }
@@ -105,6 +104,59 @@
       color: #888;
       font-size: 0.95em;
     }
+    .recomendaciones {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .rec-card {
+      background: #f5f8ff;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+    .rec-logo {
+      height: 56px;
+      width: auto;
+      max-width: 230px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 8px;
+      padding: 8px 14px;
+      margin: 0 auto 12px;
+      display: block;
+    }
+    .rec-card h4 {
+      margin: 0 0 8px 0;
+      color: #1a237e;
+      font-size: 1.05em;
+    }
+    .rec-card p {
+      font-size: 0.95em;
+      color: #333;
+      margin: 0 0 12px 0;
+    }
+    .rec-fecha {
+      font-size: 0.85em;
+      color: #888;
+      display: block;
+      margin-bottom: 14px;
+    }
+    .rec-btn {
+      background: #1976d2;
+      color: #fff;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 20px;
+      font-size: 0.95em;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .rec-btn:hover {
+      background: #0d1a36;
+    }
     @media (max-width: 600px) {
       .container {
         padding: 16px 4px;
@@ -120,7 +172,7 @@
 </head>
 <body>
   <div class="header">
-    <img src="https://github.com/pfzambranog/Zepga/raw/main/Zepga-logo.png" alt="Zepga Logo" class="logo-img">
+    <img src="Recomendaciones/Zepga-logo.jpeg" alt="Zepga Consultores" class="logo-img">
     <h1>ZEPGA Consultores</h1>
     <h2>Desarrollo de Soluciones Escalables a la Medida</h2>
   </div>
@@ -143,12 +195,27 @@
     </ul>
     <h3>Compromiso con la calidad y la arquitectura empresarial</h3>
     <p>En <b>ZEPGA Consultores</b> entregamos soluciones robustas, seguras y alineadas con estándares modernos de arquitectura. Garantizamos integridad de datos, rendimiento sostenido y escalabilidad tanto horizontal como vertical, adaptándonos a las necesidades específicas de cada cliente.</p>
+    <h3>Recomendaciones de clientes</h3>
+    <div class="recomendaciones">
+      <div class="rec-card">
+        <img class="rec-logo" src="Recomendaciones/ingredion-logo.jpg" alt="Ingredion">
+        <h4>Ingredion Colombia S.A.</h4>
+        <p>Soporte técnico profesional al software de Nómina y Recursos Humanos ADAM, por más de 27 años. Servicio excelente, serio, responsable y puntual.</p>
+        <a class="rec-btn" href="Recomendaciones/Carta_Ingredion.pdf" target="_blank">Ver carta (PDF)</a>
+      </div>
+      <div class="rec-card">
+        <img class="rec-logo" src="Recomendaciones/banco-caroni-logo.png" alt="Banco Caroní">
+        <h4>Banco Caroní, Banco Universal, C.A.</h4>
+        <p>Consultor y asesor para el software de Nómina y Recursos Humanos ADAM.</p>
+        <a class="rec-btn" href="Recomendaciones/Carta_Banco_Caroni.pdf" target="_blank">Ver carta (PDF)</a>
+      </div>
+    </div>
     <div class="contacto">
       <span class="contacto-icon">📧</span>
       <a class="contacto-btn" href="mailto:pzambrano.Zepga.contacto@gmail.com">Contáctanos</a>
     </div>
     <div class="footer">
-      © 2025 ZEPGA Consultores. Todos los derechos reservados.
+      © 2026 ZEPGA Consultores. Todos los derechos reservados.
     </div>
   </div>
 </body>
