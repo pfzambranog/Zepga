@@ -1,0 +1,167 @@
+/* ============================================================
+   Pedro Felipe Zambrano García — CV web
+   Hoja de estilos con foto de perfil en el encabezado
+   ============================================================ */
+
+/* Base */
+body {
+  font-family: Segoe UI, Arial, sans-serif;
+  margin: 0;
+  background: #eef2f7;
+  color: #222;
+}
+
+/* Encabezado */
+.hero {
+  background: linear-gradient(135deg, #19398a, #2f53d7);
+  color: #fff;
+  padding: 20px 20px 90px;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Foto de perfil (circular, centrada sobre el nombre) */
+.foto-perfil {
+  display: block;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  margin: 0 auto 18px;
+}
+
+.sub {
+  font-size: 1.2rem;
+  color: #d7e2ff;
+}
+
+.badges span {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  background: #4b75ff;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Indicadores (KPIs) */
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  max-width: 1200px;
+  margin: -35px auto 0;
+  padding: 20px;
+}
+
+.kpis div,
+section {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.kpis div {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Tarjetas y rejillas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: #f5f8ff;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+/* Barras de competencias */
+.skill {
+  margin: 12px 0;
+}
+
+.bar {
+  height: 12px;
+  background: #dbe3ef;
+  border-radius: 10px;
+}
+
+.fill {
+  height: 12px;
+  background: #356dff;
+  border-radius: 10px;
+}
+
+/* Línea de tiempo */
+.timeline .item {
+  margin: 10px 0;
+  border-left: 4px solid #356dff;
+  padding: 10px;
+}
+
+/* Secciones */
+section {
+  max-width: 1200px;
+  margin: 18px auto;
+  padding: 20px;
+  background: #eaf0fd;
+  border-top: 4px solid #2f53d7;
+}
+
+/* Tema oscuro */
+.dark {
+  background: #111827;
+  color: #eee;
+}
+
+.dark section,
+.dark .kpis div {
+  background: #1f2937;
+  color: #eee;
+}
+
+/* Navegación */
+nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+nav a,
+nav button {
+  color: #fff;
+  background: none;
+  border: none;
+}
+
+/* Foto de perfil en pantallas pequeñas */
+@media (max-width: 600px) {
+  .foto-perfil {
+    width: 110px;
+    height: 110px;
+  }
+}
